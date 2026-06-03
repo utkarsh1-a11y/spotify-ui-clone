@@ -40,7 +40,7 @@ Spotify-Clone/
 1. Clone the repository
 
 ```bash
-git clone [https://github.com/utkarsh1-a11y/spotify-ui-clone.git]
+git clone https://github.com/utkarsh1-a11y/spotify-ui-clone.git
 ```
 
 2. Open `index.html` in your browser.
